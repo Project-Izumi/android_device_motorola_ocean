@@ -38,3 +38,7 @@ PRODUCT_SOONG_NAMESPACES += $(DEVICE_PATH)
 
 # inherit from the proprietary version
 include vendor/motorola/ocean/BoardConfigVendor.mk
+
+# Export Kasumi's legacy kernel build variables to Soong. The generated
+# kernel-header module uses these for the 4.9 Android 11 kernel.
+include vendor/kasumi/config/BoardConfigLineage.mk

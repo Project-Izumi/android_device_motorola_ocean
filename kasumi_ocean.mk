@@ -46,4 +46,6 @@ BUILD_FINGERPRINT := motorola/ocean/ocean:9/PPO29.114-134/fee207:user/release-ke
 TARGET_USES_BLUR := true
 #KASUMI_BUILD_TYPE := vanilla
 #KASUMI_SHIP_ADAWAY := true
-LINEAGE_BUILDTYPE=OFFICIAL
+# Use OFFICIAL for the Kasumi product by default while allowing derivative
+# products to choose their own release type before inheriting this file.
+LINEAGE_BUILDTYPE ?= OFFICIAL
