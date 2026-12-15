@@ -28,7 +28,7 @@ PRODUCT_VERSION_CODENAME := Konata
 
 PRODUCT_SYSTEM_DEFAULT_PROPERTIES += \
     ro.izumi.name=ProjectIzumi \
-    ro.izumi.version=0.1-bringup
+    ro.izumi.version=0.1
 
 # Keep microG available as part of the ROM; do not bundle su.
 PRODUCT_PACKAGES += \
