@@ -14,12 +14,6 @@
 # limitations under the License.
 #
 
-PRODUCT_MAKEFILES := \
-    $(LOCAL_DIR)/kasumi_ocean.mk \
-    $(LOCAL_DIR)/izumi_ocean.mk
+PRODUCT_MAKEFILES := $(LOCAL_DIR)/izumi_ocean.mk
 
-COMMON_LUNCH_CHOICES := \
-    kasumi_ocean-eng \
-    kasumi_ocean-user \
-    kasumi_ocean-userdebug \
-    izumi_ocean-userdebug
+COMMON_LUNCH_CHOICES := izumi_ocean-userdebug

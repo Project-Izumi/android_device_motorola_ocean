@@ -1,21 +1,19 @@
 # Copyright 2026 Project Izumi
 # SPDX-License-Identifier: Apache-2.0
 
-# Keep Kasumi's device-specific hardware configuration and use Izumi branding.
+# These flags are consumed by the upstream vendor makefiles.
 KASUMI_BUILD_TYPE := vanilla
 KASUMI_SHIP_LAWNCHAIR := false
 KASUMI_SHIP_ADAWAY := false
 WITH_SU := false
-LINEAGE_BUILDTYPE := UNOFFICIAL
+LINEAGE_BUILDTYPE ?= UNOFFICIAL
 
-# Product inheritance is deferred. Set this before Kasumi expands PRODUCT_COPY_FILES.
+# Product inheritance is deferred. Set this before the base product expands PRODUCT_COPY_FILES.
 TARGET_CUSTOM_BOOT_ANIMATION := vendor/izumi/media/bootanimation.zip
 
 # The first product overlay wins when both provide default_wallpaper.
 $(call inherit-product, vendor/izumi/config/common.mk)
-$(call inherit-product, device/motorola/ocean/kasumi_ocean.mk)
-
-LINEAGE_BUILDTYPE := UNOFFICIAL
+$(call inherit-product, device/motorola/ocean/ocean_base.mk)
 
 PRODUCT_NAME := izumi_ocean
 PRODUCT_DEVICE := ocean

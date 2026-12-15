@@ -24,7 +24,7 @@ $(call inherit-product, vendor/motorola/ocean/ocean-vendor.mk)
 DEVICE_PACKAGE_OVERLAYS += \
     $(LOCAL_PATH)/overlay \
     $(LOCAL_PATH)/overlay-lineage \
-    $(LOCAL_PATH)/overlay-kasumi
+    $(LOCAL_PATH)/overlay-izumi
 
 PRODUCT_PACKAGES += \
     NoCutoutOverlay
