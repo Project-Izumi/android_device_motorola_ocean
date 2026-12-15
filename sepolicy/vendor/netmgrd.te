@@ -1,0 +1,2 @@
+# Reverse IP link state for IWLAN.
+set_prop(netmgrd, vendor_ocean_reverse_ip_prop)

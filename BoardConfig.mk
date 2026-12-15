@@ -46,4 +46,5 @@ include vendor/kasumi/config/BoardConfigLineage.mk
 ifeq ($(TARGET_PRODUCT),izumi_ocean)
 DEVICE_MANIFEST_FILE += $(DEVICE_PATH)/manifest_izumi.xml
 BOARD_PLAT_PRIVATE_SEPOLICY_DIR += $(DEVICE_PATH)/sepolicy/private
+BOARD_VENDOR_SEPOLICY_DIRS += $(DEVICE_PATH)/sepolicy/vendor
 endif
