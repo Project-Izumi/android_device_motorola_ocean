@@ -42,3 +42,8 @@ include vendor/motorola/ocean/BoardConfigVendor.mk
 # Export Kasumi's legacy kernel build variables to Soong. The generated
 # kernel-header module uses these for the 4.9 Android 11 kernel.
 include vendor/kasumi/config/BoardConfigLineage.mk
+
+ifeq ($(TARGET_PRODUCT),izumi_ocean)
+DEVICE_MANIFEST_FILE += $(DEVICE_PATH)/manifest_izumi.xml
+BOARD_PLAT_PRIVATE_SEPOLICY_DIR += $(DEVICE_PATH)/sepolicy/private
+endif

@@ -8,9 +8,12 @@ KASUMI_SHIP_ADAWAY := false
 WITH_SU := false
 LINEAGE_BUILDTYPE := UNOFFICIAL
 
+# Product inheritance is deferred. Set this before Kasumi expands PRODUCT_COPY_FILES.
 TARGET_CUSTOM_BOOT_ANIMATION := vendor/izumi/media/bootanimation.zip
-$(call inherit-product, device/motorola/ocean/kasumi_ocean.mk)
+
+# The first product overlay wins when both provide default_wallpaper.
 $(call inherit-product, vendor/izumi/config/common.mk)
+$(call inherit-product, device/motorola/ocean/kasumi_ocean.mk)
 
 LINEAGE_BUILDTYPE := UNOFFICIAL
 
